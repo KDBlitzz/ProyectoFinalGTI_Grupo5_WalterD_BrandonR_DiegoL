@@ -1,0 +1,9 @@
+### Configuración
+@host = http://192.168.56.10
+@key = TU_API_KEY_AQUI
+@project = 1
+
+### Listar issues del proyecto
+GET {{host}}/issues.json?project_id={{project}}
+Content-Type: application/json
+X-Redmine-API-Key: {{key}}
